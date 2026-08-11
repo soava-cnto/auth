@@ -1,0 +1,7 @@
+python-jose[cryptography]
+fastapi[standard]
+sqlalchemy
+passlib[bcrypt]
+python-multipart
+psycopg2-binary
+pwdlib[argon2]
